@@ -1,5 +1,8 @@
 # -Student-Timetable-Conflict-Detection
 Student Timetable Conflict Detection
+Name:V.Siva Sambhavi 
+ Roll number:N26V01A0389
+ section:05
 Overview
 This Python program compares course schedules represented by strings and tuples. It detects overlapping class periods, identifies room booking clashes, checks whether rooms are unavailable during a class, and validates a proposed timetable.
 Requirements
